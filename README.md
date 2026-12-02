@@ -1,5 +1,9 @@
 # Semdok Plugins
 
+> **Moved:** the Semdok plugins now live at **[github.com/Semdok/Plugins](https://github.com/Semdok/Plugins)**.
+> This repository is kept only so Semdok Harness 1.2.7 and older keep finding the plugin market here: its
+> `index.json` lists the plugins from the new repository. Please send changes and issues to Semdok/Plugins.
+
 Plugins for [Semdok Harness](https://console.semdok.com).
 
 | Plugin | What it does |
